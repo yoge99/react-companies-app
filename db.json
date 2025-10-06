@@ -1,0 +1,9 @@
+{
+  "companies": [
+    { "id": 1, "name": "Tech Solutions", "location": "New York", "industry": "IT" },
+    { "id": 2, "name": "Green Energy", "location": "San Francisco", "industry": "Energy" },
+    { "id": 3, "name": "HealthCorp", "location": "Chicago", "industry": "Healthcare" },
+    { "id": 4, "name": "EduWorld", "location": "Boston", "industry": "Education" },
+    { "id": 5, "name": "FinServe", "location": "Dallas", "industry": "Finance" }
+  ]
+}
